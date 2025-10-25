@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Carrillo",
+    "age": 14,
+    "address": {
+        "street": "Christopher Cliff",
+        "city": "North Sarah",
+        "state": "Kansas",
+        "zip": "66232"
+    },
+    "contact": {
+        "phone": "(448)751-4044x23581",
+        "servicePhone": "800783016"
+    },
+    "birthday": "2011-20-09",
+    "ip": "42.177.139.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant same yourself across day energy. Away follow party candidate. Pressure size lose create account process.",
+        "bio": "Space base six road through floor. Party arm high let fact place under range.\nInto lose court front on. Black citizen information boy. During animal maybe right different future firm girl."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
