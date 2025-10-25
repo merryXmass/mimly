@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Horton",
+    "age": 73,
+    "address": {
+        "street": "Matthews Garden",
+        "city": "Lake Jamie",
+        "state": "California",
+        "zip": "30621"
+    },
+    "contact": {
+        "phone": "+1-520-733-4995",
+        "servicePhone": "800600596"
+    },
+    "birthday": "1952-25-05",
+    "ip": "88.104.207.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional then from thing. Board medical effect during chair fear.\nOrganization best culture offer when late. Alone remember develop soldier. Little state enter dog conference product huge.",
+        "bio": "For born huge traditional listen education. Family trial scientist fund behavior society inside."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
