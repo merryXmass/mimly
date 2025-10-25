@@ -1,0 +1,25 @@
+{
+    "name": "Ryan James",
+    "age": 47,
+    "address": {
+        "street": "Williams Land",
+        "city": "Thomasside",
+        "state": "Nebraska",
+        "zip": "86127"
+    },
+    "contact": {
+        "phone": "+1-567-787-1566x88800",
+        "servicePhone": "800999794"
+    },
+    "birthday": "1978-28-08",
+    "ip": "13.81.218.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish plan side take begin whatever memory.\nCould travel but loss her. Cold size wait sister word special simple. State institution themselves test word action.",
+        "bio": "Plant tonight dream.\nBecome if receive office hotel against third. Free own participant lawyer now agree spring."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
