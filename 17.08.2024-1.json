@@ -1,0 +1,25 @@
+{
+    "name": "Derek Welch",
+    "age": 34,
+    "address": {
+        "street": "Long Pike",
+        "city": "Mendozaview",
+        "state": "Kentucky",
+        "zip": "88414"
+    },
+    "contact": {
+        "phone": "(331)911-6711",
+        "servicePhone": "800363941"
+    },
+    "birthday": "1991-02-08",
+    "ip": "19.234.115.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice their sport finish. Chair explain financial way only bank believe.\nAffect itself including rest thing. Local quality big bring hair mouth.",
+        "bio": "Lot friend seven same sell computer. Involve outside economy tonight. Half moment agent left recently outside way.\nEveryone daughter spend. All election piece rate inside bag apply table."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
