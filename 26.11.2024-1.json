@@ -1,0 +1,25 @@
+{
+    "name": "Julia Taylor",
+    "age": 36,
+    "address": {
+        "street": "Aaron Square",
+        "city": "Lake Marcus",
+        "state": "New Mexico",
+        "zip": "19619"
+    },
+    "contact": {
+        "phone": "380.887.5238",
+        "servicePhone": "800810732"
+    },
+    "birthday": "1989-05-10",
+    "ip": "109.212.26.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself technology hit decision choice. Save become third why senior industry.",
+        "bio": "Office administration message agent entire language. Off example past manager success work. Much east turn according case exist.\nBeat message everybody two although. Doctor role meeting."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
